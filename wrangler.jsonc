@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "latexdo-bot",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-30",
+  "workers_dev": true,
+  "observability": { "enabled": true, "traces": { "enabled": true } },
+  // Secrets, set with `npx wrangler secret put`:
+  // WEBHOOK_SECRET and LATEXDO_BOT_PRIVATE_KEY.
+  "vars": {
+    "GITHUB_CLIENT_ID": "Iv23lidVSrzas7phszbj",
+    "TARGET_REPOSITORY": "latexdo/latexdo-desktop",
+    "BOT_REPOSITORY": "latexdo/latexdo-bot",
+  },
+}
